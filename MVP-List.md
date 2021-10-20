@@ -1,3 +1,5 @@
+# MVP List
+
 Artisty is an Etsy clone that allows users to browse and purchase art prints of various creators around the world.
 
 ### 1. Hosting on Heroku (10/29/21)

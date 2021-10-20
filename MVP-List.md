@@ -15,5 +15,5 @@ Artisty is an Etsy clone that allows users to browse and purchase art prints of 
 + Logged in users will be able to leave comments and reviews for items.
 + Logged in users may upvote if a review was helpful.
 ## 6. Search (11/6/21, 1 day)
-+ Users will be able to look for items based on keywords.
++ Users will be able to browse for items based on keywords.
 ## 7. Production README (11/7/21, 0.5 day)

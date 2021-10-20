@@ -1,3 +1,5 @@
+# Artisty
+
 Welcome to the artisty wiki!
 
 Artisty Live (no link as of yet)

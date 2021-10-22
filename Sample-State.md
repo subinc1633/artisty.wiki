@@ -38,6 +38,16 @@
                     content: 'do u take commissions? i want to hang more prints on my wall'
                 }
             },
+            carts: {
+                1: {
+                    id: 1,
+                    userId: 1
+                },
+                2: {
+                    id: 2,
+                    userId: 2
+                }
+            },
             categories: {
                 1: {
                     id: 1,

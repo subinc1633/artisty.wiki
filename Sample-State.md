@@ -68,5 +68,5 @@
             login: ['Incorrect username or password.'],
             reviewForm: ['Review cannot be blank']
         },
-        session: { current_user_id}
+        session: { currentUserId: 2 }
     }

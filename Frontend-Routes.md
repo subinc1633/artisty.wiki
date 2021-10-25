@@ -1,28 +1,30 @@
 # Frontend Routes
-* `/`
-  * `Splash`
-  * `SessionForm`
++ `/`
+  + `Splash`
+  + `SessionForm`
 
-* `/users/:userId`
-  * `UserShow`
-  * `FavoritesIndex`
-    * `FavoritesIndexItem`
++ `/users/:userId`
+  + `UserShow`
+  + `FavoritesIndex`
+    + `FavoritesIndexItem`
 
-* `/shops/:shopId`
-  * `ShopShow`
++ `/shops/:shopId`
+  + `ShopShow`
+  + `ItemIndex`
+    + `ItemIndexList`
 
-* `/items/:itemId`
-  * `ItemShow`
-  * `ReviewForm`
-  * `ReviewIndex`
-    * `ReviewIndexItem`
++ `/items/:itemId`
+  + `ItemShow`
+  + `ReviewForm`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
 
-* `/cart?show_cart=:cartId`
-  * `CartComponent`
-  * `ItemShow`
++ `/cart?show_cart=:cartId`
+  + `CartComponent`
+  + `CartItemComponent`
 
-* `/category`
-  * `CategoryIndex`
++ `/category`
+  + `CategoryIndex`
 
-* `/category/:categoryId`
-  * `CategoryShow`
++ `/category/:categoryId`
+  + `CategoryShow`

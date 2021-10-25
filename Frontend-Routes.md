@@ -9,20 +9,20 @@
     * `FavoritesIndexItem`
 
 * `/shops/:shopId`
-    * `ShopShow`
+  * `ShopShow`
 
 * `/items/:itemId`
-    * `ItemShow`
-    * `ReviewForm`
-    * `ReviewIndex`
-        * `ReviewIndexItem`
+  * `ItemShow`
+  * `ReviewForm`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
 
 * `/cart?show_cart=:cartId`
-    * `CartComponent`
-    * `ItemShow`
+  * `CartComponent`
+  * `ItemShow`
 
 * `/category`
-    * `CategoryIndex`
+  * `CategoryIndex`
 
 * `/category/:categoryId`
-    * `CategoryShow`
+  * `CategoryShow`

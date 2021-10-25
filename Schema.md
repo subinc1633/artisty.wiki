@@ -16,6 +16,20 @@
 + index on `name`
 + index on `session_token, unique: true`
 
+## `shops`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `item_id`     | integer   | not null, indexed, foreign key |
+| `name`        | string    | not null, indexed              |
+| `description` | string    | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
++ index on `item_id`
++ index on `name`
+
 ## `reviews`
 
 | column name   | data type | details                        |

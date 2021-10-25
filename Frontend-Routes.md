@@ -1,12 +1,12 @@
 # Frontend Routes
 * `/`
-    * `Splash`
-    * `SessionForm`
+  * `Splash`
+  * `SessionForm`
 
 * `/users/:userId`
-    * `UserShow`
-    * `FavoritesIndex`
-        * `FavoritesIndexItem`
+  * `UserShow`
+  * `FavoritesIndex`
+    * `FavoritesIndexItem`
 
 * `/shops/:shopId`
     * `ShopShow`

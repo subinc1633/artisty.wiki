@@ -1,12 +1,13 @@
 # Frontend Routes
 + `/`
   + `Splash`
-  + `SessionForm`
+  + `SessionForm` (modal allows user to sign in / sign up)
+    + if logged in, the sign in/sign up buttons will show an avatar instead
 
 + `/users/:userId`
   + `UserShow`
   + `FavoritesIndex`
-    + `FavoritesIndexItem`
+    + `FavoritesIndexItem` (can only favorite items on click if logged in)
 
 + `/shops/:shopId`
   + `ShopShow`
@@ -15,7 +16,7 @@
 
 + `/items/:itemId`
   + `ItemShow`
-  + `ReviewForm`
+  + `ReviewForm` (can only submit form if logged in)
   + `ReviewIndex`
     + `ReviewIndexItem`
 

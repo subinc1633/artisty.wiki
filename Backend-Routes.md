@@ -22,7 +22,6 @@
 + `GET /api/carts/:id` - returns user's cart
 
 ### `cart_items`
-+ `GET /api/cart_items` - returns user's list of cart items
 + `POST /api/cart_items` - creates a cart item
 + `DELETE /api/cart_items/:id` - removes a cart item
 

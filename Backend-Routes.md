@@ -29,7 +29,3 @@
 ### `categories`
 + `GET /api/categories` - returns all relevant categories
 + `GET /api/categories/:id` - returns a specific category
-
-### `favorites`
-+ `POST /api/favorites` - favorite an item
-+ `DELETE /api/favorites` - remove an item from favorites

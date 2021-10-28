@@ -13,9 +13,9 @@ Artisty is an Etsy clone that allows users to browse and purchase art prints of 
 ### 4. Shopping Cart (11/5/21, 2 days)
 + Users can add or delete items to their shopping carts and review their carts.
 + To checkout, users can select their payment method.
-### 5. Comments / Reviews (11/7/21, 2 days)
-+ Logged in users will be able to leave comments and reviews for items.
-+ Logged in users may edit or delete comments/reviews.
+### 5. Reviews (11/7/21, 2 days)
++ Logged in users will be able to leave reviews for items.
++ Logged in users may edit or delete reviews.
 + Logged in users may upvote if a review was helpful.
 ### 6. Search (11/9/21, 2 days)
 + Users will be able to browse for items based on keywords.

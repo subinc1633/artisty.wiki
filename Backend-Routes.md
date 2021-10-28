@@ -23,6 +23,7 @@
 
 ### `cart_items`
 + `POST /api/cart_items` - creates a cart item
++ `PATCH /api/cart_items/:id` - edits a cart item
 + `DELETE /api/cart_items/:id` - removes a cart item
 
 ### `categories`

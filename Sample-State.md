@@ -11,18 +11,30 @@
                     id: 2,
                     email: 'stationerylvr@paper.com',
                     name: 'Highlighter Smith'
-                },
-                3: {
-                    id: 3,
-                    email: 'yuzu@yuzu.org',
-                    name: 'Yuzu'
                 }
             },
+            shops: {
+                1: {
+                    id: 1,
+                    name: 'yuzuland',
+                    description: 'i draw and stuff'
+                }
+            }
             items: {
                 1: {
                     id: 1,
-                    sellerId: 3,
-                    title: 'im yuzu'
+                    shopId: 1,
+                    categoryId: 1
+                    title: 'im yuzu',
+                    description: 'self-portrait',
+                    imageUrl: '/yuzu.png',
+                    price: '99.99',
+                    options: {
+                        size: '20x20',
+                        quantity: '5'
+                    },
+                    favorite: true,
+                    fav_count: 20
                 }
             },
             reviews: {
@@ -57,18 +69,6 @@
                     description: 'images of seasonal fruits'
                 }
             },
-            favorites: {
-                1: {
-                    id: 1,
-                    likerId: 1,
-                    itemId: 1,
-                },
-                2: {
-                    id: 2,
-                    likerId: 2,
-                    itemId: 1,
-                }
-            }
         },
         ui: {
             modal: true/false,

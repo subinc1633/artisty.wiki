@@ -12,6 +12,7 @@
 ### `items`
 + `GET /api/items` - returns all relevant items
 + `GET /api/items/:id` - returns a specific item
+  + item will also display all the reviews on that item's show page
 
 ### `reviews`
 + `POST /api/items/:id/reviews` - creates a review for an item
@@ -20,6 +21,7 @@
 
 ### `carts`
 + `GET /api/carts/:id` - returns user's cart
+  + cart will display all of the cart's items on the cart's show page
 
 ### `cart_items`
 + `POST /api/cart_items` - creates a cart item

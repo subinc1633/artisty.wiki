@@ -68,7 +68,7 @@
   + refers to `shops` table
 + index on `category_id`
   + refers to `categories` table
-+ `options` column is for users to select the size/type of item
++ `options` column is for users to select the size/type of item (optional column)
 
 ## `carts`
 

@@ -58,7 +58,7 @@
 | `description` | text      | not null                       |
 | `image_url`   | text      | not null                       |
 | `price`       | integer   | not null                       |
-| `options`     | string    | not null                       |
+| `options`     | string    |                                |
 | `favorite`    | boolean   | not null, default: false       |
 | `fav_count`   | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
